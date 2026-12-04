@@ -28,6 +28,12 @@ kitty
 
 noctalia (optional if you will have a waybar)
 
+zsh
+
+starship
+
+zenfetch (just "git clone https://github.com/anoplaymc/zenfetch" to your home folder)
+
 ## How to download and install:
 Enter this command in your ~ home folder for better work
 ```bash
